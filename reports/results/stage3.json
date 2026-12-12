@@ -1,0 +1,281 @@
+{
+  "n_zones": 220,
+  "income_tercile_cutoffs": [
+    70720.10381541571,
+    103995.0
+  ],
+  "n_rows_train": 596640,
+  "n_rows_test": 322080,
+  "accuracy": {
+    "pooled_wape_model": 0.23442452949655032,
+    "pooled_wape_seasonal_naive": 0.28548967838287354,
+    "pooled_bias_model": -0.0849336647747631
+  },
+  "fairness": {
+    "wape_gap_low_minus_high": {
+      "gap": 0.2846175966847995,
+      "ci_low": 0.2139503406436295,
+      "ci_high": 0.35154949442232913,
+      "g1_mean": 0.5949398704985237,
+      "g2_mean": 0.3103222738137242,
+      "n1": 74,
+      "n2": 74
+    },
+    "bias_gap_low_minus_high": {
+      "gap": -0.13083663231993825,
+      "ci_low": -0.15742878628085388,
+      "ci_high": -0.11028194431468047,
+      "g1_mean": -0.19090702283461858,
+      "g2_mean": -0.060070390514680334,
+      "n1": 74,
+      "n2": 74
+    },
+    "noise_floor_gap": {
+      "gap": 0.24274980386935135,
+      "ci_low": 0.17892413826126294,
+      "ci_high": 0.29969592400592815,
+      "g1_mean": 0.4563206590494199,
+      "g2_mean": 0.21357085518006852,
+      "n1": 74,
+      "n2": 74
+    },
+    "excess_wape_gap": {
+      "gap": 0.0418677928154481,
+      "ci_low": 0.024938902739883896,
+      "ci_high": 0.06239629323537071,
+      "g1_mean": 0.13861921144910377,
+      "g2_mean": 0.09675141863365568,
+      "n1": 74,
+      "n2": 74
+    },
+    "wape_ratio_low_over_high": 1.9171677984534417
+  },
+  "wape_regression": {
+    "intercept": {
+      "coef": 1.7110166235959752,
+      "ci_low": 1.4108994785029894,
+      "ci_high": 2.018198444562867
+    },
+    "log_test_volume": {
+      "coef": -0.15407217893911718,
+      "ci_low": -0.16441040869128362,
+      "ci_high": -0.14220422912122424
+    },
+    "log_income": {
+      "coef": 0.013692810149984927,
+      "ci_low": -0.01832280500727813,
+      "ci_high": 0.04400621478386125
+    },
+    "log_income_alone": -0.2771390165142464
+  },
+  "intersectional": {
+    "low-income / Manhattan": {
+      "wape": {
+        "mean": 0.4536143304521895,
+        "ci_low": 0.30244923007460567,
+        "ci_high": 0.6182851286740414,
+        "n": 14
+      },
+      "bias": {
+        "mean": -0.15100568133832573,
+        "ci_low": -0.17819468316521236,
+        "ci_high": -0.13184607303719148,
+        "n": 14
+      },
+      "excess_wape": {
+        "mean": 0.13206231890636702,
+        "ci_low": 0.08714442957459832,
+        "ci_high": 0.19417519010875064,
+        "n": 14
+      }
+    },
+    "low-income / Outer boroughs": {
+      "wape": {
+        "mean": 0.6279158298426682,
+        "ci_low": 0.5875444551479575,
+        "ci_high": 0.6675803881505,
+        "n": 60
+      },
+      "bias": {
+        "mean": -0.2267851284519455,
+        "ci_low": -0.2565578824340177,
+        "ci_high": -0.20366823890724842,
+        "n": 60
+      },
+      "excess_wape": {
+        "mean": 0.14014915304240902,
+        "ci_low": 0.126171396009102,
+        "ci_high": 0.15495536052784745,
+        "n": 60
+      }
+    },
+    "high-income / Manhattan": {
+      "wape": {
+        "mean": 0.2297474708260237,
+        "ci_low": 0.19689227737936557,
+        "ci_high": 0.27388266105997777,
+        "n": 47
+      },
+      "bias": {
+        "mean": -0.052425410620493565,
+        "ci_low": -0.060329140440914975,
+        "ci_high": -0.04558829843795909,
+        "n": 47
+      },
+      "excess_wape": {
+        "mean": 0.09415635160658632,
+        "ci_low": 0.08595994978319305,
+        "ci_high": 0.10264261084105902,
+        "n": 47
+      }
+    },
+    "high-income / Outer boroughs": {
+      "wape": {
+        "mean": 0.4505821160515731,
+        "ci_low": 0.35659873997801844,
+        "ci_high": 0.5496577080923049,
+        "n": 27
+      },
+      "bias": {
+        "mean": -0.11346579672558813,
+        "ci_low": -0.1313847081098287,
+        "ci_high": -0.10333143610345538,
+        "n": 27
+      },
+      "excess_wape": {
+        "mean": 0.1012687575326282,
+        "ci_low": 0.08641014780462646,
+        "ci_high": 0.11704183332019824,
+        "n": 27
+      }
+    }
+  },
+  "proxy": {
+    "zone_log_volume (model input)": {
+      "auc_predict_low_income": 0.7409292854498335,
+      "spearman_with_log_income": 0.5724210525130387
+    },
+    "dist_midtown_km (not a model input)": {
+      "auc_predict_low_income": 0.6764161421695668,
+      "spearman_with_log_income": -0.48238562404557567
+    },
+    "Bronx flag (not a model input)": {
+      "auc_predict_low_income": 0.6739170677526841,
+      "spearman_with_log_income": -0.523528190424282
+    }
+  },
+  "tradeoff": [
+    {
+      "strategy": "volume reweighting (income-blind)",
+      "param": 0.0,
+      "pooled_wape": 0.23442452949655032,
+      "wape_gap": 0.2846175966847995,
+      "bias_gap": -0.13083663231993825,
+      "mean_zone_wape": 0.46631385487018495
+    },
+    {
+      "strategy": "volume reweighting (income-blind)",
+      "param": 0.25,
+      "pooled_wape": 0.23446532351327784,
+      "wape_gap": 0.2844433359308058,
+      "bias_gap": -0.13742719761443403,
+      "mean_zone_wape": 0.466033808524104
+    },
+    {
+      "strategy": "volume reweighting (income-blind)",
+      "param": 0.5,
+      "pooled_wape": 0.23467507734008627,
+      "wape_gap": 0.28426681483776617,
+      "bias_gap": -0.13795282109933962,
+      "mean_zone_wape": 0.4656227192948071
+    },
+    {
+      "strategy": "volume reweighting (income-blind)",
+      "param": 0.75,
+      "pooled_wape": 0.23542725588121213,
+      "wape_gap": 0.2839023734939437,
+      "bias_gap": -0.13968994995526207,
+      "mean_zone_wape": 0.46593291490070304
+    },
+    {
+      "strategy": "volume reweighting (income-blind)",
+      "param": 1.0,
+      "pooled_wape": 0.2380968284922991,
+      "wape_gap": 0.28271762037595966,
+      "bias_gap": -0.14048585493197635,
+      "mean_zone_wape": 0.46685007553595914
+    },
+    {
+      "strategy": "group reweighting (uses income)",
+      "param": 2.0,
+      "pooled_wape": 0.23511659263731827,
+      "wape_gap": 0.28351172382512496,
+      "bias_gap": -0.13778345774298645,
+      "mean_zone_wape": 0.4666209675261788
+    },
+    {
+      "strategy": "group reweighting (uses income)",
+      "param": 4.0,
+      "pooled_wape": 0.23524428133147016,
+      "wape_gap": 0.2830522464942982,
+      "bias_gap": -0.14196285254679342,
+      "mean_zone_wape": 0.4669121768521265
+    },
+    {
+      "strategy": "group reweighting (uses income)",
+      "param": 8.0,
+      "pooled_wape": 0.2358141034766836,
+      "wape_gap": 0.2824250589400666,
+      "bias_gap": -0.14825049546303362,
+      "mean_zone_wape": 0.4678949808635187
+    },
+    {
+      "strategy": "online recalibration (income-blind)",
+      "param": 0.25,
+      "pooled_wape": 0.2317786762006537,
+      "wape_gap": 0.2807989517157461,
+      "bias_gap": -0.10365266624771904,
+      "bias_gap_ci": [
+        -0.1227458344749909,
+        -0.08865849335276604
+      ],
+      "mean_zone_wape": 0.46122581194237505
+    },
+    {
+      "strategy": "online recalibration (income-blind)",
+      "param": 0.5,
+      "pooled_wape": 0.2307058228295364,
+      "wape_gap": 0.2790884891764187,
+      "bias_gap": -0.07410659915638312,
+      "bias_gap_ci": [
+        -0.08822796717539555,
+        -0.06341987901845891
+      ],
+      "mean_zone_wape": 0.45895238977767877
+    },
+    {
+      "strategy": "online recalibration (income-blind)",
+      "param": 0.75,
+      "pooled_wape": 0.23135934835024158,
+      "wape_gap": 0.28034152106382804,
+      "bias_gap": -0.04198255919375599,
+      "bias_gap_ci": [
+        -0.05034549661557489,
+        -0.03597860194216326
+      ],
+      "mean_zone_wape": 0.4600936940282902
+    },
+    {
+      "strategy": "online recalibration (income-blind)",
+      "param": 1.0,
+      "pooled_wape": 0.23391679175933175,
+      "wape_gap": 0.2853163322563548,
+      "bias_gap": -0.0070421280109436366,
+      "bias_gap_ci": [
+        -0.010131877412733935,
+        -0.003896529149137562
+      ],
+      "mean_zone_wape": 0.4653971478574435
+    }
+  ]
+}

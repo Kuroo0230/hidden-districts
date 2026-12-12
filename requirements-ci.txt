@@ -1,0 +1,6 @@
+# What CI needs to lint and test (no torch: tests cover data, drift, fairness and the API)
+-r requirements-api.txt
+matplotlib==3.11.2
+pytest==9.1.1
+httpx==0.29.0
+ruff==0.16.9

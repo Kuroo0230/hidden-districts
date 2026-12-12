@@ -1,0 +1,13 @@
+# raw public data: download with scripts/download_data.sh
+data/raw/*.csv
+data/raw/*.zip
+data/raw/__MACOSX/
+# local MLflow store (absolute paths); a run summary is exported to reports/results/mlflow_runs.csv
+mlruns/
+mlflow.db
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/

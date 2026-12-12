@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements-ci.txt
+      - name: Lint (ruff)
+        run: ruff check src api pipelines tests
+      - name: Test (pytest)
+        run: pytest -q
+
+  build:
+    needs: lint-test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t hidden-districts-api:${{ github.sha }} .
+      - name: Smoke-test container
+        run: |
+          docker run -d -p 8000:8000 --name api hidden-districts-api:${{ github.sha }}
+          for i in $(seq 1 20); do curl -fs localhost:8000/health && break; sleep 1; done
+          curl -fs localhost:8000/health | grep '"status":"ok"'
+          docker stop api

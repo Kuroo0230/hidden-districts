@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "names": [
+    "Downtown mixed (evening peak)",
+    "Core hubs: Midtown & airports",
+    "Outer-borough commuter (AM origin)",
+    "Nightlife",
+    "Manhattan residential (balanced week)"
+  ],
+  "silhouette": 0.19584844356110456,
+  "ari_vs_stage1_k5": 0.45714602216150574,
+  "cluster_sizes": [
+    49,
+    22,
+    86,
+    22,
+    37
+  ],
+  "window": [
+    "2015-01-01",
+    "2015-03-31"
+  ],
+  "n_zones": 216,
+  "data": "Uber NYC pickups (TLC FOIL / FiveThirtyEight)",
+  "counts_sha256": "5ca8c0df6b87b8b0"
+}

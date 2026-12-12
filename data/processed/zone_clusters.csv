@@ -1,0 +1,221 @@
+zone_id,zone,borough,income,dist_midtown_km,cluster_k2,cluster_k5,type_k2,type_k5
+3,Allerton/Pelham Gardens,Bronx,76731.0,16.589418480380054,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+4,Alphabet City,Manhattan,83344.0,3.87543576102341,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+7,Astoria,Queens,84922.5,5.556073791837591,1,0,Outer-borough residential,Nightlife
+9,Auburndale,Queens,89009.46512652974,16.658082381394998,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+10,Baisley Park,Queens,87685.0,18.600785930029808,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+11,Bath Beach,Brooklyn,68349.77101652508,17.193959520733124,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+12,Battery Park,Manhattan,199903.77672377927,6.625174570727937,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+13,Battery Park City,Manhattan,228075.5,5.7234694864059845,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+14,Bay Ridge,Brooklyn,88546.0,15.27312117591806,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+15,Bay Terrace/Fort Totten,Queens,100016.0,17.036903885917404,1,1,Outer-borough residential,Manhattan residential (balanced week)
+16,Bayside,Queens,102343.0,17.869944957048602,1,0,Outer-borough residential,Nightlife
+17,Bedford,Brooklyn,51507.0,7.978974477740585,1,0,Outer-borough residential,Nightlife
+18,Bedford Park,Bronx,43018.8666583045,14.597633690893336,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+19,Bellerose,Queens,112325.0,21.948681900748262,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+20,Belmont,Bronx,41550.0,13.907351340686825,1,0,Outer-borough residential,Nightlife
+21,Bensonhurst East,Brooklyn,61356.0,17.410678990734763,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+22,Bensonhurst West,Brooklyn,62162.0,16.231126132880632,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+24,Bloomingdale,Manhattan,87450.96069996787,5.171741361506062,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+25,Boerum Hill,Brooklyn,151261.7806185714,8.046931492201555,1,0,Outer-borough residential,Nightlife
+26,Borough Park,Brooklyn,51194.0,14.12991112618098,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+28,Briarwood/Jamaica Hills,Queens,72001.0,15.762560699621776,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+29,Brighton Beach,Brooklyn,57404.021135992894,19.7964279875957,1,0,Outer-borough residential,Nightlife
+31,Bronx Park,Bronx,46288.0,14.448654836942117,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+32,Bronxdale,Bronx,55527.16472511559,15.554598759161626,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+33,Brooklyn Heights,Brooklyn,157133.84886353172,6.965165425169697,1,1,Outer-borough residential,Manhattan residential (balanced week)
+34,Brooklyn Navy Yard,Brooklyn,103408.23458572238,6.467572946711725,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+35,Brownsville,Brooklyn,35840.0,12.225555430282926,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+36,Bushwick North,Brooklyn,79136.0,8.571938804989008,1,0,Outer-borough residential,Nightlife
+37,Bushwick South,Brooklyn,75133.99172517304,8.803572846989459,1,0,Outer-borough residential,Nightlife
+38,Cambria Heights,Queens,117018.0,22.219966713212344,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+39,Canarsie,Brooklyn,79885.0,15.172793138383408,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+40,Carroll Gardens,Brooklyn,130396.0,8.80647439813772,1,0,Outer-borough residential,Nightlife
+41,Central Harlem,Manhattan,68831.0,5.902524706064487,1,0,Outer-borough residential,Nightlife
+42,Central Harlem North,Manhattan,49948.66666666666,7.685946523157966,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+43,Central Park,Manhattan,155564.86838923025,3.198235379291504,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+45,Chinatown,Manhattan,99641.0,5.1748742021640775,1,0,Outer-borough residential,Nightlife
+47,Claremont/Bathgate,Bronx,33317.0,11.841250011506077,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+48,Clinton East,Manhattan,107811.0,0.5979304718215841,1,0,Outer-borough residential,Nightlife
+49,Clinton Hill,Brooklyn,74839.0,8.027669179929289,1,0,Outer-borough residential,Nightlife
+50,Clinton West,Manhattan,117366.84607810833,1.2237520543850289,1,0,Outer-borough residential,Nightlife
+51,Co-Op City,Bronx,57003.0,18.47652417773471,1,0,Outer-borough residential,Nightlife
+52,Cobble Hill,Brooklyn,147668.01269735265,7.989813894768186,1,1,Outer-borough residential,Manhattan residential (balanced week)
+53,College Point,Queens,86717.0,12.283172286214349,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+54,Columbia Street,Brooklyn,145463.58475726203,8.008102436250391,1,0,Outer-borough residential,Nightlife
+55,Coney Island,Brooklyn,40467.0,20.131638769554197,1,0,Outer-borough residential,Nightlife
+56,Corona,Queens,69391.0,10.849664303432256,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+60,Crotona Park East,Bronx,37611.6902355474,11.90349755846919,1,0,Outer-borough residential,Nightlife
+61,Crown Heights North,Brooklyn,73447.5,10.071713713196244,1,0,Outer-borough residential,Nightlife
+62,Crown Heights South,Brooklyn,76679.21333455456,10.630121793985948,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+63,Cypress Hills,Brooklyn,61791.98352690837,12.239715326847907,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+64,Douglaston,Queens,113156.5,20.73529744651622,1,0,Outer-borough residential,Nightlife
+65,Downtown Brooklyn/MetroTech,Brooklyn,163310.0,6.967930112248066,1,1,Outer-borough residential,Manhattan residential (balanced week)
+66,DUMBO/Vinegar Hill,Brooklyn,110390.32655759656,6.198145779784676,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+67,Dyker Heights,Brooklyn,83980.0,15.571205336922912,1,1,Outer-borough residential,Manhattan residential (balanced week)
+68,East Chelsea,Manhattan,127813.5,1.6149070956236535,1,0,Outer-borough residential,Nightlife
+69,East Concourse/Concourse Village,Bronx,34316.0,10.091286567661,1,0,Outer-borough residential,Nightlife
+70,East Elmhurst,Queens,72342.0,9.880939573541708,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+71,East Flatbush/Farragut,Brooklyn,90976.0,13.263981523337662,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+72,East Flatbush/Remsen Village,Brooklyn,66769.5029281778,12.899488867894714,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+73,East Flushing,Queens,66405.39655731646,15.01646290507237,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+74,East Harlem North,Manhattan,36989.0,6.283431043487828,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+75,East Harlem South,Manhattan,35640.0,4.886031434085936,1,1,Outer-borough residential,Manhattan residential (balanced week)
+76,East New York,Brooklyn,56298.0,14.156556569875049,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+77,East New York/Pennsylvania Avenue,Brooklyn,52569.0,12.692544939724437,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+78,East Tremont,Bronx,33080.0,12.8187057791781,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+79,East Village,Manhattan,152863.0,3.378289331560834,1,0,Outer-borough residential,Nightlife
+80,East Williamsburg,Brooklyn,90521.69111331948,6.269830536419704,1,0,Outer-borough residential,Nightlife
+81,Eastchester,Bronx,63948.465707493866,18.54090798181444,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+82,Elmhurst,Queens,67489.0,9.358951568914124,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+83,Elmhurst/Maspeth,Queens,70720.10381541571,8.160561735065503,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+85,Erasmus,Brooklyn,75947.0,12.76446841549848,1,0,Outer-borough residential,Nightlife
+87,Financial District North,Manhattan,189886.0,5.9863695982454805,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+88,Financial District South,Manhattan,197670.73233360503,6.459262485558829,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+89,Flatbush/Ditmas Park,Brooklyn,89998.31096194693,13.513739995925054,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+90,Flatiron,Manhattan,145934.0,1.9974443892361349,1,0,Outer-borough residential,Nightlife
+91,Flatlands,Brooklyn,87141.5,15.374198310734256,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+92,Flushing,Queens,54756.0,13.197675312105948,1,0,Outer-borough residential,Nightlife
+93,Flushing Meadows-Corona Park,Queens,75273.74013509012,12.335157659714632,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+94,Fordham South,Bronx,42319.28493032393,13.280557297165466,1,0,Outer-borough residential,Nightlife
+95,Forest Hills,Queens,103995.0,12.303654008279684,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+97,Fort Greene,Brooklyn,119759.91087882938,7.527162374766743,1,0,Outer-borough residential,Nightlife
+98,Fresh Meadows,Queens,82655.0,17.7372917741597,1,0,Outer-borough residential,Nightlife
+100,Garment District,Manhattan,128455.24129442264,0.5706112597938376,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+101,Glen Oaks,Queens,112311.0,23.15883207415901,1,1,Outer-borough residential,Manhattan residential (balanced week)
+102,Glendale,Queens,85650.63369731866,11.0545747930943,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+106,Gowanus,Brooklyn,153269.61920321122,9.404573513438702,1,0,Outer-borough residential,Nightlife
+107,Gramercy,Manhattan,150288.0,2.3578224086664847,1,0,Outer-borough residential,Nightlife
+108,Gravesend,Brooklyn,53858.24355205037,18.861379566135632,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+112,Greenpoint,Brooklyn,126250.0,4.383627611762366,1,0,Outer-borough residential,Nightlife
+113,Greenwich Village North,Manhattan,144670.09499909845,2.9223817256045908,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+114,Greenwich Village South,Manhattan,137147.76958072584,3.4465231279928905,1,0,Outer-borough residential,Nightlife
+116,Hamilton Heights,Manhattan,64807.0,8.281211675095149,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+119,Highbridge,Bronx,36536.0,10.185370309052551,1,0,Outer-borough residential,Nightlife
+121,Hillcrest/Pomonok,Queens,114881.0,15.770625378963144,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+122,Hollis,Queens,79500.0,19.624039487695867,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+123,Homecrest,Brooklyn,64762.258501288445,17.664338765560583,1,1,Outer-borough residential,Manhattan residential (balanced week)
+124,Howard Beach,Queens,95370.0,16.23105524109585,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+125,Hudson Sq,Manhattan,140783.85295469916,3.982852005524605,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+126,Hunts Point,Bronx,41032.5,10.343382358599657,1,0,Outer-borough residential,Nightlife
+127,Inwood,Manhattan,65109.0,13.245715131827945,1,0,Outer-borough residential,Nightlife
+128,Inwood Hill Park,Manhattan,64070.12433911787,13.719366894493394,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+129,Jackson Heights,Queens,72353.5,8.438504101521703,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+130,Jamaica,Queens,76915.0,17.20423153210547,1,0,Outer-borough residential,Nightlife
+131,Jamaica Estates,Queens,87149.95946075623,18.12415754598756,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+132,JFK Airport,Queens,90680.41222149452,20.825570729771115,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+133,Kensington,Brooklyn,87759.0,13.078928531378308,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+134,Kew Gardens,Queens,88306.0,14.330791083401976,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+135,Kew Gardens Hills,Queens,76888.0,14.228557475048724,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+136,Kingsbridge Heights,Bronx,43985.0,13.67930712163217,1,0,Outer-borough residential,Nightlife
+137,Kips Bay,Manhattan,145864.0,2.094877110416298,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+138,LaGuardia Airport,Queens,72300.48479500218,9.59582430252516,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+139,Laurelton,Queens,109612.36285697328,22.234574555765924,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+140,Lenox Hill East,Manhattan,105391.0,2.721134747909085,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+141,Lenox Hill West,Manhattan,153854.0,2.3948623095930084,1,1,Outer-borough residential,Manhattan residential (balanced week)
+142,Lincoln Square East,Manhattan,151468.0,1.7701556752167749,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+143,Lincoln Square West,Manhattan,197680.0,2.0057894906659084,1,1,Outer-borough residential,Manhattan residential (balanced week)
+144,Little Italy/NoLiTa,Manhattan,118609.2444533471,4.237227042679561,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+145,Long Island City/Hunters Point,Queens,173939.0,3.3880277758665573,1,0,Outer-borough residential,Nightlife
+146,Long Island City/Queens Plaza,Queens,100324.5044344051,4.288408158513535,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+147,Longwood,Bronx,39232.946869019484,10.005863189582255,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+148,Lower East Side,Manhattan,91484.35371798596,4.367193529997212,1,0,Outer-borough residential,Nightlife
+149,Madison,Brooklyn,72799.0,17.311576528808885,1,1,Outer-borough residential,Manhattan residential (balanced week)
+150,Manhattan Beach,Brooklyn,61320.0,20.05345119720641,1,0,Outer-borough residential,Nightlife
+151,Manhattan Valley,Manhattan,106916.0,4.677079405912531,1,1,Outer-borough residential,Manhattan residential (balanced week)
+152,Manhattanville,Manhattan,59349.82735232829,7.183666778274195,1,0,Outer-borough residential,Nightlife
+153,Marble Hill,Manhattan,61432.04610920145,14.561245944727418,1,0,Outer-borough residential,Nightlife
+155,Marine Park/Mill Basin,Brooklyn,87487.73233970543,17.010107132151948,1,1,Outer-borough residential,Manhattan residential (balanced week)
+157,Maspeth,Queens,90572.0,7.962049150169718,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+158,Meatpacking/West Village West,Manhattan,143925.0166690733,3.230262871769986,1,0,Outer-borough residential,Nightlife
+159,Melrose South,Bronx,35813.0,9.072381287582584,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+160,Middle Village,Queens,89500.0,9.918774271708935,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+161,Midtown Center,Manhattan,138420.34304535412,0.6571456500736128,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+162,Midtown East,Manhattan,152142.4117663894,1.1166582197109407,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+163,Midtown North,Manhattan,138041.8791344712,0.9777927535693108,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+164,Midtown South,Manhattan,135110.28707647498,1.048463112895544,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+165,Midwood,Brooklyn,65051.0,15.432738858250652,1,1,Outer-borough residential,Manhattan residential (balanced week)
+166,Morningside Heights,Manhattan,63125.0,6.060705801662601,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+167,Morrisania/Melrose,Bronx,36997.68445208403,10.427825741632091,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+168,Mott Haven/Port Morris,Bronx,26400.0,7.971545478245773,1,0,Outer-borough residential,Nightlife
+169,Mount Hope,Bronx,41145.0,12.177432249369382,1,0,Outer-borough residential,Nightlife
+170,Murray Hill,Manhattan,145091.67716068306,1.2839839706686178,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+171,Murray Hill-Queens,Queens,84020.0,14.863657648623692,1,0,Outer-borough residential,Nightlife
+173,North Corona,Queens,71113.56245548483,10.332689022921995,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+174,Norwood,Bronx,44690.16999495477,15.99319603792152,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+175,Oakland Gardens,Queens,100577.0,19.523022654853666,1,1,Outer-borough residential,Manhattan residential (balanced week)
+177,Ocean Hill,Brooklyn,57812.0,10.886835052991993,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+178,Ocean Parkway South,Brooklyn,64137.98366686466,15.695727525514924,1,1,Outer-borough residential,Manhattan residential (balanced week)
+179,Old Astoria,Queens,103409.0,5.045451611813198,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+180,Ozone Park,Queens,84419.0,14.836723366458171,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+181,Park Slope,Brooklyn,163317.0,9.749651877278836,1,0,Outer-borough residential,Nightlife
+182,Parkchester,Bronx,57920.851797953896,13.922851831051997,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+183,Pelham Bay,Bronx,62803.888813722646,16.450369448479876,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+185,Pelham Parkway,Bronx,67448.24600986912,15.38431690010513,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+186,Penn Station/Madison Sq West,Manhattan,125518.25927653749,1.2074914919262285,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+188,Prospect-Lefferts Gardens,Brooklyn,82716.0,11.493441667532128,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+189,Prospect Heights,Brooklyn,125747.0,9.062772339568154,1,0,Outer-borough residential,Nightlife
+190,Prospect Park,Brooklyn,114154.0889636611,10.807579280498434,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+191,Queens Village,Queens,90001.66666666667,21.092755452976377,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+192,Queensboro Hill,Queens,68393.10213708854,14.430208040918412,1,1,Outer-borough residential,Manhattan residential (balanced week)
+193,Queensbridge/Ravenswood,Queens,104891.08003331495,3.673064230785864,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+194,Randalls Island,Manhattan,33470.423238925265,6.306032785231992,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+195,Red Hook,Brooklyn,143212.36107434423,9.38284701724813,0,3,Core (Manhattan & hubs),Parks & leisure (weekend)
+196,Rego Park,Queens,86006.0,10.883918071265787,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+197,Richmond Hill,Queens,79101.0,14.814118870513685,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+198,Ridgewood,Queens,85127.0,9.088758734860091,1,0,Outer-borough residential,Nightlife
+200,Riverdale/North Riverdale/Fieldston,Bronx,111418.0,17.06744756066415,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+202,Roosevelt Island,Manhattan,120759.0,3.0251948107158904,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+203,Rosedale,Queens,101416.0,23.53847663792172,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+205,Saint Albans,Queens,96094.0,20.156163419951596,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+208,Schuylerville/Edgewater Park,Bronx,85946.0,15.448619091134027,1,0,Outer-borough residential,Nightlife
+209,Seaport,Manhattan,155125.06946958762,5.651647311705968,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+210,Sheepshead Bay,Brooklyn,66505.8667581069,18.84173757109325,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+211,SoHo,Manhattan,126890.0,4.026538056776672,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+212,Soundview/Bruckner,Bronx,40025.0,12.46916321849982,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+213,Soundview/Castle Hill,Bronx,51379.0,12.620620904795338,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+215,South Jamaica,Queens,73118.0,17.85217213466737,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+216,South Ozone Park,Queens,94368.5,16.69284265042002,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+217,South Williamsburg,Brooklyn,79125.63159554757,6.426881338582098,1,0,Outer-borough residential,Nightlife
+218,Springfield Gardens North,Queens,71728.0,20.29557677158885,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+219,Springfield Gardens South,Queens,111065.0,21.458840021431094,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+220,Spuyten Duyvil/Kingsbridge,Bronx,66780.0,15.198920302681437,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+222,Starrett City,Brooklyn,38670.0,15.047032294611586,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+223,Steinway,Queens,97233.0,7.082455848082807,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+224,Stuy Town/Peter Cooper Village,Manhattan,124530.29367112467,3.006073989229317,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+225,Stuyvesant Heights,Brooklyn,77600.0,8.983689339733385,1,0,Outer-borough residential,Nightlife
+226,Sunnyside,Queens,96559.0,5.59933599146263,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+227,Sunset Park East,Brooklyn,71201.5,13.011835633275805,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+228,Sunset Park West,Brooklyn,69407.51299389223,11.946481471416424,1,0,Outer-borough residential,Nightlife
+229,Sutton Place/Turtle Bay North,Manhattan,161236.0,1.7202093522353552,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+230,Times Sq/Theatre District,Manhattan,118522.44743054568,0.229996958611053,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+231,TriBeCa/Civic Center,Manhattan,220805.0,4.854249294588478,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+232,Two Bridges/Seward Park,Manhattan,43362.0,4.81564801749553,1,0,Outer-borough residential,Nightlife
+233,UN/Turtle Bay South,Manhattan,139964.0,1.5546880781466994,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+234,Union Sq,Manhattan,149401.97942539607,2.007910241110328,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+235,University Heights/Morris Heights,Bronx,34800.0,12.029437788739068,1,0,Outer-borough residential,Nightlife
+236,Upper East Side North,Manhattan,146185.32036289998,3.461149790144723,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+237,Upper East Side South,Manhattan,151875.51300215587,2.047521766355145,0,1,Core (Manhattan & hubs),Manhattan residential (balanced week)
+238,Upper West Side North,Manhattan,141110.58603281382,3.8917062401518674,1,1,Outer-borough residential,Manhattan residential (balanced week)
+239,Upper West Side South,Manhattan,166994.0,2.9441442321184828,1,1,Outer-borough residential,Manhattan residential (balanced week)
+240,Van Cortlandt Park,Bronx,79362.52083949996,17.50943240977674,1,0,Outer-borough residential,Nightlife
+241,Van Cortlandt Village,Bronx,52569.051015478726,15.194274565393028,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+242,Van Nest/Morris Park,Bronx,63937.5,15.04171912749864,1,1,Outer-borough residential,Manhattan residential (balanced week)
+243,Washington Heights North,Manhattan,68162.0,11.878419146785932,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+244,Washington Heights South,Manhattan,56752.0,10.0208768512117,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+246,West Chelsea/Hudson Yards,Manhattan,119686.62747068676,1.6444923916756873,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+247,West Concourse,Bronx,39729.326999858335,9.420924507720317,0,0,Core (Manhattan & hubs),Nightlife
+248,West Farms/Bronx River,Bronx,42472.574195158166,12.74939009160066,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+249,West Village,Manhattan,147267.0,2.987741429028268,1,0,Outer-borough residential,Nightlife
+250,Westchester Village/Unionport,Bronx,59868.83217555168,14.16411920931608,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+252,Whitestone,Queens,95987.0,14.690936110515937,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+254,Williamsbridge/Olinville,Bronx,60892.0,17.435531906692404,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+255,Williamsburg (North Side),Brooklyn,104299.55085454148,4.959180008260294,1,0,Outer-borough residential,Nightlife
+256,Williamsburg (South Side),Brooklyn,94824.0,5.66597719595867,1,0,Outer-borough residential,Nightlife
+257,Windsor Terrace,Brooklyn,113286.57133492004,11.624741506729762,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+258,Woodhaven,Queens,82704.5,13.37417414283308,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+259,Woodlawn/Wakefield,Bronx,75750.0,19.179883503617297,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+260,Woodside,Queens,72273.0,6.8442586598162585,1,2,Outer-borough residential,Outer-borough commuter (AM origin)
+261,World Trade Center,Manhattan,204574.0,5.907330036564581,0,4,Core (Manhattan & hubs),Core hubs: Midtown & airports
+262,Yorkville East,Manhattan,137548.82956030764,3.84155903061271,1,1,Outer-borough residential,Manhattan residential (balanced week)
+263,Yorkville West,Manhattan,146077.66666666666,3.710529818056367,1,1,Outer-borough residential,Manhattan residential (balanced week)

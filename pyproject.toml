@@ -1,0 +1,23 @@
+[project]
+name = "hidden-districts"
+version = "1.0.0"
+description = "RK2 Machine Learning II final project, variant 1: The Hidden Districts (urban mobility)"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["hidden_districts", "api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/build_report.py" = ["E501"]  # long f-strings of report prose

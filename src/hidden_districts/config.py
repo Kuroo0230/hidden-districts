@@ -15,7 +15,10 @@ FIG = ROOT / "reports" / "figures"
 RES = ROOT / "reports" / "results"
 
 for _p in (DATA_PROC, MODELS, FIG, RES):
-    _p.mkdir(parents=True, exist_ok=True)
+    try:
+        _p.mkdir(parents=True, exist_ok=True)
+    except OSError:  # read-only location, e.g. the non-root serving container: nothing is written there
+        pass
 
 SEED = 42
 SEEDS = [0, 1, 2, 3, 4]  # >= 5 runs wherever randomness matters
